@@ -1,1 +1,246 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #0b0b18;
+    color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 10%;
+    background: #121225;
+    position: sticky;
+    top: 0;
+}
+
+.logo {
+    color: #00e5ff;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 22px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00e5ff;
+}
+
+section {
+    padding: 90px 10%;
+    min-height: 70vh;
+}
+
+.home {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.home h1 {
+    font-size: 48px;
+}
+
+.home h1 span {
+    color: #00e5ff;
+}
+
+.home p {
+    color: #bbb;
+    margin: 18px 0;
+    line-height: 1.8;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #00e5ff;
+    color: #090919;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.profile {
+    width: 240px;
+    height: 240px;
+    border-radius: 50%;
+    border: 5px solid #00e5ff;
+    object-fit: cover;
+}
+
+h2 {
+    font-size: 35px;
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+h2 span {
+    color: #00e5ff;
+}
+
+.about p {
+    text-align: center;
+    color: #bbb;
+    line-height: 2;
+    max-width: 800px;
+    margin: auto;
+}
+
+.skills-container, .projects-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.skill, .project {
+    background: #17172d;
+    padding: 25px;
+    border-radius: 15px;
+    width: 220px;
+    text-align: center;
+    border: 1px solid #292945;
+    transition: 0.3s;
+}
+
+.skill:hover, .project:hover {
+    transform: translateY(-8px);
+    border-color: #00e5ff;
+}
+
+.project p {
+    color: #bbb;
+    margin-top: 12px;
+}
+
+.contact {
+    text-align: center;
+}
+
+.contact p {
+    color: #bbb;
+    margin: 15px;
+}
+
+footer {
+    text-align: center;
+    background: #121225;
+    padding: 20px;
+    color: #aaa;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">MyPortfolio.</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="home" id="home">
+    <div>
+        <h1>Hello, I'm <span>Your Name</span></h1>
+        <h3>I'm a Student & Web Developer</h3>
+        <p>
+            Welcome to my personal portfolio!
+            I love learning new technologies,
+            creating websites and building creative projects.
+        </p>
+        <a href="#contact" class="btn">Contact Me</a>
+    </div>
+
+    <img src="https://placehold.co/400x400/17172d/00e5ff?text=Your+Photo"
+         class="profile" alt="My Profile">
+</section>
+
+<section class="about" id="about">
+    <h2>About <span>Me</span></h2>
+    <p>
+        Hi! My name is Your Name. I am passionate about technology,
+        programming and creativity. I enjoy exploring new ideas,
+        developing my skills and working on interesting projects.
+        My goal is to become a successful professional in my field.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>My <span>Skills</span></h2>
+    <div class="skills-container">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">Python</div>
+        <div class="skill">Communication</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>My <span>Projects</span></h2>
+    <div class="projects-container">
+        <div class="project">
+            <h3>Project 01</h3>
+            <p>My first website design project.</p>
+        </div>
+        <div class="project">
+            <h3>Project 02</h3>
+            <p>A creative web development project.</p>
+        </div>
+        <div class="project">
+            <h3>Project 03</h3>
+            <p>A project showcasing my technical skills.</p>
+        </div>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Contact <span>Me</span></h2>
+    <p>Email: yourname@gmail.com</p>
+    <p>Location: Your City, India</p>
+    <a href="mailto:yourname@gmail.com" class="btn">
+        Send Email
+    </a>
+</section>
+
+<footer>
+    <p>© 2026 Your Name | All Rights Reserved</p>
+</footer>
+
+<script>
+    console.log("Welcome to my portfolio website!");
+</script>
+
+</body>
+</html>
+
